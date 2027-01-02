@@ -278,7 +278,7 @@
   ],
   "author": {
     "name": "Rajat Malik <support@rajatmalik.dev> (https://rajatmalik.dev)",
-    "url": "https://github.com/malikrajat",
+    "url": "https://rajatmalik.dev",
     "email": "support@rajatmalik.dev"
   },
   "license": "MIT",
@@ -303,6 +303,7 @@
   "publishConfig": {
     "access": "public"
   },
+  "packageManager": "pnpm@11.5.1",
   "module": "fesm2022/codewithrajat-rm-ng-dropdown.mjs",
   "typings": "types/codewithrajat-rm-ng-dropdown.d.ts",
   "exports": {
